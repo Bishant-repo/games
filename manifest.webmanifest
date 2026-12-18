@@ -1,0 +1,16 @@
+{
+  "name": "Nepali Arcade",
+  "short_name": "Nepali Arcade",
+  "description": "PLAY NEPAL. EXPLORE BEYOND. 15 original Nepali HTML5 browser games.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#ff5c1a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

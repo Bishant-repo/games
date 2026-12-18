@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All 15 Games — Nepali Arcade</title>
+  <meta name="description" content="Browse and play all 15 original Nepali HTML5 browser games across Himalayan Adventure, Kathmandu & City, Culture & Festivals, and Traditional Games.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/games.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="games">
+  <header id="site-header"></header>
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <p class="section-kicker">Complete Arcade Catalog</p>
+        <h1>All 15 Nepali Arcade Games</h1>
+        <p>Every game runs instantaneously in your browser using locally bundled assets. Search, filter by category, or jump straight into your favorites.</p>
+      </div>
+    </section>
+    <section class="page-section compact">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" id="games-filter-tabs"></div>
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="games-search-input" class="search-input" placeholder="Filter by title or genre..." aria-label="Search games">
+          </div>
+        </div>
+        <div style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);margin-bottom:16px;" id="games-count-label">15 games shown</div>
+        <div class="games-grid" id="all-games-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="/js/storage-manager.js"></script>
+  <script src="/js/audio-manager.js"></script>
+  <script src="/js/game-registry.js"></script>
+  <script src="/js/achievement-system.js"></script>
+  <script src="/js/player-system.js"></script>
+  
+  <script src="/js/navigation.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

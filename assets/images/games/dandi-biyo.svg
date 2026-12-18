@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="dbSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141C2B"/>
+      <stop offset="48%" stop-color="#3B2B3A"/>
+      <stop offset="80%" stop-color="#C9642A"/>
+      <stop offset="100%" stop-color="#E5A24C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#dbSky)"/>
+  <!-- Warm Sun & Himalayan Backdrop -->
+  <circle cx="620" cy="165" r="56" fill="#FFE6A3" opacity="0.92"/>
+  <path d="M0 320 L130 190 L250 280 L380 155 L520 265 L670 185 L800 285 V370 H0 Z" fill="#2A2438"/>
+  <path d="M380 155 L340 202 L366 196 L384 212 L405 194 Z" fill="#FFF3E0" opacity="0.85"/>
+  <!-- Nepali Terraced Hills -->
+  <path d="M0 365 Q240 315 480 355 T800 340 V600 H0 Z" fill="#355E3B"/>
+  <path d="M0 420 Q280 378 540 412 T800 398 V600 H0 Z" fill="#284A2F"/>
+  <path d="M0 485 Q300 450 600 478 T800 465 V600 H0 Z" fill="#1D3624"/>
+  <!-- Dusty village playing pitch -->
+  <ellipse cx="320" cy="530" rx="280" ry="62" fill="#8C6239"/>
+  <ellipse cx="220" cy="522" rx="34" ry="11" fill="#4E331A"/>
+  <!-- Trajectory Arc -->
+  <path d="M225 485 Q430 150 695 270" fill="none" stroke="#FFE082" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+  <!-- Impact Burst -->
+  <g transform="translate(265,425)" stroke="#FFF3C4" stroke-width="4" stroke-linecap="round">
+    <line x1="-24" y1="-24" x2="-42" y2="-40"/>
+    <line x1="0" y1="-30" x2="0" y2="-54"/>
+    <line x1="24" y1="-22" x2="44" y2="-36"/>
+    <line x1="30" y1="6" x2="52" y2="12"/>
+  </g>
+  <!-- Dandi (Long Wooden Stick) mid-swing -->
+  <g transform="rotate(-38 235 450)">
+    <rect x="85" y="440" width="215" height="18" rx="9" fill="#C47D3B" stroke="#4F2C10" stroke-width="3"/>
+    <rect x="102" y="440" width="44" height="18" fill="#FF5C1A" opacity="0.85"/>
+  </g>
+  <!-- Biyo (Tapered Small Wooden Pin) soaring through golden sky! -->
+  <g transform="translate(545,235) rotate(22)">
+    <polygon points="-46,0 -26,-11 26,-11 46,0 26,11 -26,11" fill="#F2B866" stroke="#5E3514" stroke-width="3"/>
+    <line x1="-22" y1="-10" x2="-22" y2="10" stroke="#FF5C1A" stroke-width="4"/>
+    <line x1="22" y1="-10" x2="22" y2="10" stroke="#FF5C1A" stroke-width="4"/>
+  </g>
+  <!-- Distance Target Flags -->
+  <line x1="650" y1="455" x2="650" y2="395" stroke="#FFF" stroke-width="3"/>
+  <polygon points="650,395 690,408 650,420" fill="#FF5C1A"/>
+  <line x1="730" y1="448" x2="730" y2="388" stroke="#FFF" stroke-width="3"/>
+  <polygon points="730,388 770,401 730,413" fill="#E5B55C"/>
+</svg>

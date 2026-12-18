@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nepali Arcade — Play Nepal. Explore Beyond.</title>
+  <meta name="description" content="Discover Nepali Arcade: 15 original, instantly playable HTML5 browser games inspired by the Himalayas, Kathmandu Valley, Nepali festivals, and timeless traditional games.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/games.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- A. CINEMATIC HERO SECTION -->
+    <section class="hero-section" aria-label="Featured Flagship Game">
+      <div class="hero-backdrop">
+        <img src="/assets/images/hero-himalayan-rush.webp" alt="Himalayan Rush runner leaping across a mountain suspension bridge at twilight" class="hero-keyart" width="1600" height="900">
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="hero-clouds" aria-hidden="true">
+        <div class="hero-cloud c1"></div>
+        <div class="hero-cloud c2"></div>
+      </div>
+      <canvas class="hero-snow-canvas" id="hero-snow-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-content">
+        <div>
+          <p class="hero-eyebrow">NEPALI ARCADE · 15 ORIGINAL BROWSER GAMES</p>
+          <h1 class="hero-title">THE HIMALAYAS ARE CALLING.</h1>
+          <p class="hero-subtitle">Discover Nepal through a universe of unforgettable games. Play instantly in your browser—no downloads, no accounts required.</p>
+          <div class="hero-actions">
+            <a href="/games/himalayan-rush/" class="btn btn-primary btn-lg">PLAY NOW</a>
+            <a href="/games/" class="btn btn-secondary btn-lg">EXPLORE GAMES</a>
+          </div>
+        </div>
+
+        <aside class="hero-spotlight-card" aria-label="Flagship Spotlight">
+          <div class="spotlight-label">Flagship Release · Game 01</div>
+          <h2 class="spotlight-title">Himalayan Rush</h2>
+          <p class="spotlight-desc">Sprint across swaying suspension bridges, dodge rolling boulders, survive alpine avalanches, and unlock Nepali runners.</p>
+          <div class="spotlight-stats">
+            <div><strong id="hero-rush-best">Unset</strong><span>Your Local Best</span></div>
+            <div><strong>60 FPS</strong><span>HTML5 Canvas</span></div>
+            <div><strong>Mobile + PC</strong><span>Instant Play</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- B. FEATURED GAMES -->
+    <section class="page-section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Curated Highlights</p>
+            <h2 class="section-title" id="featured-heading">Featured Games</h2>
+            <p class="section-subtitle">Start with our studio's signature Himalayan, city, and culinary experiences.</p>
+          </div>
+          <a href="/games/" class="section-link">View All 15 Games &rarr;</a>
+        </div>
+        <div class="games-grid" id="featured-games-grid"></div>
+      </div>
+    </section>
+
+    <!-- C. EXPLORE CATEGORIES -->
+    <section class="page-section compact" aria-labelledby="categories-heading" style="background-color:var(--bg-surface);border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Four Worlds of Nepal</p>
+            <h2 class="section-title" id="categories-heading">Explore Categories</h2>
+          </div>
+        </div>
+        <div class="categories-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- D. TRENDING GAMES (LOCAL PLAY STATS) -->
+    <section class="page-section" aria-labelledby="trending-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Most Played on This Device</p>
+            <h2 class="section-title" id="trending-heading">Trending Games</h2>
+            <p class="section-subtitle">Dynamically ranked from your locally recorded play history.</p>
+          </div>
+          <a href="/profile/" class="section-link">Local Records &rarr;</a>
+        </div>
+        <div class="games-grid" id="trending-games-grid"></div>
+      </div>
+    </section>
+
+    <!-- E & F. DAILY CHALLENGE + PLAYER PROGRESSION -->
+    <section class="page-section compact" aria-label="Daily Challenge and Player Progression" style="padding-bottom:84px;">
+      <div class="container">
+        <div class="dual-hub-grid">
+          <div class="hub-panel">
+            <div class="hub-panel-head">
+              <div>
+                <p class="section-kicker">Today's Objectives</p>
+                <h2 class="section-title" style="font-size:1.55rem;">Daily Challenge</h2>
+              </div>
+              <div class="countdown-box" id="daily-countdown">Resets in --:--:--</div>
+            </div>
+            <div class="challenge-list" id="daily-challenges-list"></div>
+            <p class="local-note">Generated from your local device date and stored on this browser. Without a backend server, daily progress is local-only and does not sync across devices.</p>
+          </div>
+
+          <div class="hub-panel" id="home-player-hub">
+            <!-- Hydrated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/storage-manager.js"></script>
+  <script src="/js/audio-manager.js"></script>
+  <script src="/js/game-registry.js"></script>
+  <script src="/js/achievement-system.js"></script>
+  <script src="/js/player-system.js"></script>
+  <script src="/js/navigation.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

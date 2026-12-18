@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="carromBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#241C16"/>
+      <stop offset="100%" stop-color="#0C0D10"/>
+    </radialGradient>
+    <linearGradient id="boardWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D7AA"/>
+      <stop offset="100%" stop-color="#D9B178"/>
+    </linearGradient>
+    <linearGradient id="frameWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A2715"/>
+      <stop offset="100%" stop-color="#271208"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#carromBg)"/>
+  <!-- Carrom Board Frame -->
+  <rect x="145" y="45" width="510" height="510" rx="28" fill="url(#frameWood)" stroke="#6B3B21" stroke-width="4"/>
+  <rect x="180" y="80" width="440" height="440" rx="12" fill="url(#boardWood)" stroke="#8A572E" stroke-width="3"/>
+  <!-- Corner Pockets -->
+  <circle cx="204" cy="104" r="21" fill="#140D0A" stroke="#7A4C27" stroke-width="3"/>
+  <circle cx="596" cy="104" r="21" fill="#140D0A" stroke="#7A4C27" stroke-width="3"/>
+  <circle cx="204" cy="496" r="21" fill="#140D0A" stroke="#7A4C27" stroke-width="3"/>
+  <circle cx="596" cy="496" r="21" fill="#140D0A" stroke="#7A4C27" stroke-width="3"/>
+  <!-- Diagonal Arrow Lines -->
+  <line x1="230" y1="130" x2="328" y2="228" stroke="#3D2618" stroke-width="2"/>
+  <line x1="570" y1="130" x2="472" y2="228" stroke="#3D2618" stroke-width="2"/>
+  <line x1="230" y1="470" x2="328" y2="372" stroke="#3D2618" stroke-width="2"/>
+  <line x1="570" y1="470" x2="472" y2="372" stroke="#3D2618" stroke-width="2"/>
+  <!-- Baselines -->
+  <rect x="260" y="138" width="280" height="20" rx="10" fill="none" stroke="#3D2618" stroke-width="2"/>
+  <circle cx="260" cy="148" r="10" fill="#C93135" stroke="#3D2618" stroke-width="2"/>
+  <circle cx="540" cy="148" r="10" fill="#C93135" stroke="#3D2618" stroke-width="2"/>
+  <rect x="260" y="442" width="280" height="20" rx="10" fill="none" stroke="#3D2618" stroke-width="2"/>
+  <circle cx="260" cy="452" r="10" fill="#C93135" stroke="#3D2618" stroke-width="2"/>
+  <circle cx="540" cy="452" r="10" fill="#C93135" stroke="#3D2618" stroke-width="2"/>
+  <!-- Center Star / Rose -->
+  <circle cx="400" cy="300" r="68" fill="none" stroke="#3D2618" stroke-width="2.5"/>
+  <circle cx="400" cy="300" r="56" fill="none" stroke="#C93135" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Queen & Clustered Coins -->
+  <circle cx="400" cy="300" r="16" fill="#D92B4B" stroke="#7A1123" stroke-width="2.5"/>
+  <circle cx="400" cy="300" r="8" fill="none" stroke="#FFD678" stroke-width="1.5"/>
+  <circle cx="368" cy="285" r="15" fill="#FBF5E8" stroke="#9C8462" stroke-width="2.5"/>
+  <circle cx="432" cy="285" r="15" fill="#23252C" stroke="#0C0D10" stroke-width="2.5"/>
+  <circle cx="372" cy="322" r="15" fill="#23252C" stroke="#0C0D10" stroke-width="2.5"/>
+  <circle cx="428" cy="322" r="15" fill="#FBF5E8" stroke="#9C8462" stroke-width="2.5"/>
+  <circle cx="400" cy="264" r="15" fill="#FBF5E8" stroke="#9C8462" stroke-width="2.5"/>
+  <circle cx="400" cy="336" r="15" fill="#23252C" stroke="#0C0D10" stroke-width="2.5"/>
+  <!-- Aim Line & Glowing Striker -->
+  <line x1="355" y1="452" x2="396" y2="318" stroke="#FF5C1A" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="355" cy="452" r="21" fill="#FF7B29" stroke="#FFF4D9" stroke-width="3.5"/>
+  <circle cx="355" cy="452" r="11" fill="none" stroke="#FFF4D9" stroke-width="2"/>
+</svg>

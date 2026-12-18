@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Nepali Arcade</title>
+  <meta name="description" content="Nepali Arcade privacy policy explaining local-only browser storage, zero tracking, and how to delete your saved game progress.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/games.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="static">
+  <header id="site-header"></header>
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <p class="section-kicker">Transparent &amp; Local-First</p>
+        <h1>Privacy Policy</h1>
+        <p>Nepali Arcade runs strictly in your browser with zero account sign-ups, zero backend databases, and zero hidden tracking.</p>
+      </div>
+    </section>
+    <section class="container prose-container">
+      <article class="prose-block">
+        <h2>1. Local-Only Data Storage</h2>
+        <p>All player nicknames, chosen avatars, high scores, XP totals, unlocked achievements, favorite games, and audio preferences are saved exclusively inside your own web browser via <code>localStorage</code> and <code>IndexedDB</code>.</p>
+        <p>None of this gameplay or profile data is transmitted to any Nepali Arcade server or external analytics service.</p>
+      </article>
+      <article class="prose-block">
+        <h2>2. No Sensitive Personal Data</h2>
+        <p>Nepali Arcade does not request passwords, email addresses, payment details, location data, or camera/microphone access. Please do not enter private or sensitive personal details into your local nickname field.</p>
+      </article>
+      <article class="prose-block">
+        <h2>3. Managing &amp; Deleting Your Data</h2>
+        <p>You can permanently erase all locally stored game progress, scores, and profile settings at any time by visiting your <a href="/profile/" style="color:var(--accent-orange);text-decoration:underline;">Player Profile</a> and clicking <strong>Reset All Local Data</strong>, or by clearing site data in your browser settings.</p>
+      </article>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="/js/storage-manager.js"></script>
+  <script src="/js/audio-manager.js"></script>
+  <script src="/js/game-registry.js"></script>
+  <script src="/js/achievement-system.js"></script>
+  <script src="/js/player-system.js"></script>
+  
+  <script src="/js/navigation.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

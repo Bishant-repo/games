@@ -1,0 +1,117 @@
+/* ==========================================================================
+   NEPALI ARCADE — Responsive Breakpoints & Motion Preferences
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .games-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 1060px) {
+  .main-nav {
+    display: none;
+  }
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 920px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .dual-hub-grid,
+  .game-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .achievements-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding: 0 16px;
+  }
+  .games-grid,
+  .games-grid.three-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .hero-section {
+    min-height: 500px;
+    padding: 64px 0 42px;
+  }
+  .arcade-viewport {
+    aspect-ratio: 4 / 3;
+    min-height: 360px;
+    max-height: 68vh;
+  }
+  .arcade-hud {
+    padding: 10px 12px;
+  }
+  .hud-game-title {
+    display: none;
+  }
+  .controls-list {
+    grid-template-columns: 1fr;
+  }
+  .header-profile-meta {
+    display: none;
+  }
+  .header-profile-pill {
+    padding: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .games-grid,
+  .games-grid.three-col {
+    grid-template-columns: 1fr;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .overlay-card {
+    padding: 20px;
+  }
+  .overlay-score-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .avatar-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .touch-controls-bar.auto-mobile {
+    display: flex;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="tiharBg" cx="50%" cy="54%" r="70%">
+      <stop offset="0%" stop-color="#3A1C12"/>
+      <stop offset="55%" stop-color="#190E14"/>
+      <stop offset="100%" stop-color="#0B0B10"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB940" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FF5C1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tiharBg)"/>
+  <!-- Traditional Newari courtyard arches backdrop -->
+  <path d="M0 0 H800 V135 C720 115, 660 155, 580 130 C500 105, 460 150, 400 130 C340 150, 300 105, 220 130 C140 155, 80 115, 0 135 Z" fill="#1E1212" opacity="0.9"/>
+  <!-- Marigold Garlands -->
+  <path d="M20 15 Q160 120 300 20 Q400 95 500 20 Q640 120 780 15" fill="none" stroke="#FF7B1C" stroke-width="14" stroke-dasharray="1 18" stroke-linecap="round"/>
+  <path d="M20 20 Q160 125 300 25 Q400 100 500 25 Q640 125 780 20" fill="none" stroke="#F7C242" stroke-width="9" stroke-dasharray="1 18" stroke-linecap="round" stroke-dashoffset="9"/>
+  <!-- Stone courtyard floor disc -->
+  <ellipse cx="400" cy="340" rx="285" ry="198" fill="#161419" stroke="#362A26" stroke-width="3"/>
+  <ellipse cx="400" cy="340" rx="245" ry="168" fill="#1F1A20" stroke="#4D372B" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Rangoli Mandala -->
+  <g transform="translate(0,15)">
+    <circle cx="400" cy="325" r="142" fill="#2A1721" stroke="#E5B55C" stroke-width="3"/>
+    <ellipse cx="400" cy="245" rx="18" ry="68" fill="#FF5C1A" opacity="0.92" transform="rotate(0.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E5B55C" opacity="0.92" transform="rotate(22.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E83E59" opacity="0.92" transform="rotate(45.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#24B8A8" opacity="0.92" transform="rotate(67.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#FF5C1A" opacity="0.92" transform="rotate(90.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E5B55C" opacity="0.92" transform="rotate(112.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E83E59" opacity="0.92" transform="rotate(135.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#24B8A8" opacity="0.92" transform="rotate(157.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#FF5C1A" opacity="0.92" transform="rotate(180.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E5B55C" opacity="0.92" transform="rotate(202.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E83E59" opacity="0.92" transform="rotate(225.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#24B8A8" opacity="0.92" transform="rotate(247.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#FF5C1A" opacity="0.92" transform="rotate(270.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E5B55C" opacity="0.92" transform="rotate(292.5 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#E83E59" opacity="0.92" transform="rotate(315.0 400 325)"/><ellipse cx="400" cy="245" rx="18" ry="68" fill="#24B8A8" opacity="0.92" transform="rotate(337.5 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FFD36E" transform="rotate(15 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FF7B29" transform="rotate(45 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#F2506E" transform="rotate(75 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FFD36E" transform="rotate(105 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FF7B29" transform="rotate(135 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#F2506E" transform="rotate(165 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FFD36E" transform="rotate(195 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FF7B29" transform="rotate(225 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#F2506E" transform="rotate(255 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FFD36E" transform="rotate(285 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#FF7B29" transform="rotate(315 400 325)"/><ellipse cx="400" cy="272" rx="12" ry="42" fill="#F2506E" transform="rotate(345 400 325)"/>
+    <circle cx="400" cy="325" r="46" fill="#1A0E16" stroke="#FFD678" stroke-width="3"/>
+    <circle cx="400" cy="325" r="28" fill="#FF5C1A"/>
+    <circle cx="400" cy="325" r="14" fill="#FFF3C4"/>
+  </g>
+  <!-- Lit Diyos around Rangoli -->
+  
+    <g transform="translate(592.0,325.0)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(535.8,422.6)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(400.0,463.0)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(264.2,422.6)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(208.0,325.0)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(264.2,227.4)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(400.0,187.0)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+    <g transform="translate(535.8,227.4)">
+      <circle cx="0" cy="-14" r="34" fill="url(#lampGlow)"/>
+      <path d="M-20 0 C-18 14, 18 14, 20 0 Z" fill="#9E4B1E" stroke="#E5B55C" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C76728"/>
+      <path d="M0 -24 C7 -14, 7 -4, 0 -2 C-7 -4, -7 -14, 0 -24 Z" fill="#FFB330"/>
+      <path d="M0 -18 C3.5 -12, 3.5 -5, 0 -3 C-3.5 -5, -3.5 -12, 0 -18 Z" fill="#FFF7D1"/>
+    </g>
+  <!-- Floating warm bokeh sparkles -->
+  <circle cx="120" cy="180" r="3" fill="#FFD36E" opacity="0.7"/>
+  <circle cx="690" cy="195" r="4" fill="#FF8C3B" opacity="0.65"/>
+  <circle cx="655" cy="480" r="3" fill="#FFD36E" opacity="0.6"/>
+  <circle cx="155" cy="495" r="3.5" fill="#FF8C3B" opacity="0.6"/>
+  <circle cx="725" cy="340" r="2.5" fill="#FFF3C4" opacity="0.75"/>
+  <circle cx="82" cy="330" r="2.5" fill="#FFF3C4" opacity="0.75"/>
+</svg>

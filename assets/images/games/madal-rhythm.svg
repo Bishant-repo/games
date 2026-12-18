@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="madalBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#291A16"/>
+      <stop offset="60%" stop-color="#131117"/>
+      <stop offset="100%" stop-color="#090A0E"/>
+    </radialGradient>
+    <linearGradient id="woodBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8C4822"/>
+      <stop offset="45%" stop-color="#5B2B14"/>
+      <stop offset="100%" stop-color="#311509"/>
+    </linearGradient>
+    <linearGradient id="laneGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF5C1A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FF5C1A" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#madalBg)"/>
+  <!-- Perspective Rhythm Lanes -->
+  <polygon points="310,0 490,0 710,600 90,600" fill="url(#laneGlow)"/>
+  <line x1="355" y1="0" x2="245" y2="600" stroke="#E5B55C" stroke-opacity="0.22" stroke-width="2"/>
+  <line x1="400" y1="0" x2="400" y2="600" stroke="#E5B55C" stroke-opacity="0.22" stroke-width="2"/>
+  <line x1="445" y1="0" x2="555" y2="600" stroke="#E5B55C" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Falling Beat Bars -->
+  <rect x="262" y="455" width="96" height="18" rx="9" fill="#FF5C1A"/>
+  <rect x="445" y="492" width="102" height="18" rx="9" fill="#E5B55C"/>
+  <rect x="358" y="532" width="84" height="18" rx="9" fill="#32C4A0"/>
+  <!-- Soundwave Rings -->
+  <circle cx="400" cy="300" r="125" fill="none" stroke="#FF5C1A" stroke-width="2.5" opacity="0.7"/><circle cx="400" cy="300" r="139" fill="none" stroke="#E5B55C" stroke-width="1.2" stroke-dasharray="14 10" opacity="0.59"/><circle cx="400" cy="300" r="175" fill="none" stroke="#FF5C1A" stroke-width="2.5" opacity="0.5"/><circle cx="400" cy="300" r="189" fill="none" stroke="#E5B55C" stroke-width="1.2" stroke-dasharray="14 10" opacity="0.42"/><circle cx="400" cy="300" r="230" fill="none" stroke="#FF5C1A" stroke-width="2.5" opacity="0.32"/><circle cx="400" cy="300" r="244" fill="none" stroke="#E5B55C" stroke-width="1.2" stroke-dasharray="14 10" opacity="0.27"/><circle cx="400" cy="300" r="290" fill="none" stroke="#FF5C1A" stroke-width="2.5" opacity="0.18"/><circle cx="400" cy="300" r="304" fill="none" stroke="#E5B55C" stroke-width="1.2" stroke-dasharray="14 10" opacity="0.15"/><circle cx="400" cy="300" r="355" fill="none" stroke="#FF5C1A" stroke-width="2.5" opacity="0.1"/><circle cx="400" cy="300" r="369" fill="none" stroke="#E5B55C" stroke-width="1.2" stroke-dasharray="14 10" opacity="0.09"/>
+  <!-- Traditional Nepali Madal Drum (tilted dynamically) -->
+  <g transform="rotate(-14 400 300)">
+    <path d="M210 228 Q400 202 590 238 L590 362 Q400 398 210 372 Z" fill="url(#woodBody)" stroke="#240F07" stroke-width="4"/>
+    <line x1="235" y1="224" x2="253" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="253" y1="224" x2="235" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="271" y1="224" x2="289" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="289" y1="224" x2="271" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="307" y1="224" x2="325" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="325" y1="224" x2="307" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="343" y1="224" x2="361" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="361" y1="224" x2="343" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="379" y1="224" x2="397" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="397" y1="224" x2="379" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="415" y1="224" x2="433" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="433" y1="224" x2="415" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="451" y1="224" x2="469" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="469" y1="224" x2="451" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="487" y1="224" x2="505" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="505" y1="224" x2="487" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/><line x1="523" y1="224" x2="541" y2="376" stroke="#E8C99B" stroke-width="5" stroke-linecap="round"/><line x1="541" y1="224" x2="523" y2="376" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/>
+    <!-- Red cloth strap accent -->
+    <rect x="372" y="214" width="56" height="172" rx="4" fill="#C72B35" opacity="0.88"/>
+    <rect x="388" y="214" width="24" height="172" fill="#E5B55C" opacity="0.35"/>
+    <!-- Left Bass Head (Bhale) -->
+    <ellipse cx="210" cy="300" rx="34" ry="74" fill="#EFE0C6" stroke="#7A4424" stroke-width="6"/>
+    <ellipse cx="210" cy="300" rx="18" ry="42" fill="#231F20"/>
+    <!-- Right Treble Head (Pothi) -->
+    <ellipse cx="590" cy="300" rx="28" ry="62" fill="#F2E5CE" stroke="#7A4424" stroke-width="6"/>
+    <ellipse cx="590" cy="300" rx="14" ry="33" fill="#231F20"/>
+  </g>
+  <!-- Himalayan mountain silhouette & pagoda horizon -->
+  <path d="M0 565 L120 495 L220 545 L330 480 L450 540 L600 470 L720 530 L800 490 V600 H0 Z" fill="#0B0C10" opacity="0.85"/>
+</svg>
